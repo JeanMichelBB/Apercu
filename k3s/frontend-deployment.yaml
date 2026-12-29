@@ -15,7 +15,7 @@ spec:
       containers:
         - name: apercu-frontend
           image: jeanmichelbb/ap-fe:latest
-          imagePullPolicy: Always
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
           resources:
